@@ -1,76 +1,46 @@
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=nullvalue.exe&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=still%20learning%20%C2%B7%20still%20compiling&descSize=16&descAlignY=58" alt="header" width="100%" />
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1000&color=00FF41&background=0D1117&center=true&vCenter=true&width=435&lines=Informatics+Engineering+Student;C%2B%2B+Learner+by+Day;Bug+Bounty+Tinkerer+by+Night;still+learning+%C2%B7+still+compiling)](https://github.com/meow-xth)
-
-[![Followers](https://img.shields.io/github/followers/meow-xth?logo=github&style=for-the-badge&color=0891b2&labelColor=1c1917)](https://github.com/meow-xth?tab=followers)
-[![Stars](https://img.shields.io/github/stars/meow-xth?style=for-the-badge&logo=github&color=0891b2&labelColor=1c1917)](https://github.com/meow-xth?tab=stars)
-[![Repos](https://img.shields.io/badge/Repos-4-0891b2?style=for-the-badge&logo=github&labelColor=1c1917)](https://github.com/meow-xth?tab=repositories)
-[![Profile Views](https://komarev.com/ghpvc/?username=meow-xth&style=for-the-badge&color=blueviolet)](https://github.com/meow-xth)
-
+ 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0D1117&height=180&section=header&text=nullvalue.exe&fontSize=52&fontColor=00FF41&animation=fadeIn&fontAlignY=38&desc=still%20learning%20%C2%B7%20still%20compiling&descSize=15&descAlignY=60" alt="nullvalue.exe" width="100%" />
+ 
+<a href="https://github.com/meow-xth"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1000&color=00FF41&center=true&vCenter=true&width=435&background=0D1117&lines=Informatics+Engineering+Student;C%2B%2B+learner+by+day;Bug+bounty+tinkerer+by+night" alt="typing intro" /></a>
+ 
+<br/>
+ 
+<a href="https://github.com/meow-xth?tab=followers"><img src="https://img.shields.io/github/followers/meow-xth?style=flat-square&logo=github&label=followers&color=00FF41&labelColor=0D1117" alt="followers" /></a>
+<img src="https://komarev.com/ghpvc/?username=meow-xth&style=flat-square&color=00FF41&label=views" alt="profile views" />
+ 
 </div>
-
----
-
+ 
+### `$ whoami`
+ 
+```yaml
+name    : nullvalue.exe
+role    : Informatics Engineering student
+learning: C++
+building: bug bounty tooling, Neovim setup
+ask_me  : shell scripting, Neovim, C++ basics
+status  : still learning, still compiling
+```
+ 
+### `$ ls ./stack`
+ 
 <div align="center">
-
-<h2>🛠️ Tech Stack</h2>
-
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/Shell-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Shell" />
-<img src="https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white" alt="Lua" />
-<img src="https://img.shields.io/badge/Neovim-57A143?style=for-the-badge&logo=neovim&logoColor=white" alt="Neovim" />
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-
+ 
+<img src="https://skillicons.dev/icons?i=cpp,py,bash,lua,neovim,linux&theme=dark" alt="C++, Python, Shell, Lua, Neovim, Linux" />
+ 
+</div>
+ 
+### `$ ./snake --contributions`
+ 
+<div align="center">
+ 
+<img src="https://raw.githubusercontent.com/meow-xth/meow-xth/output/github-contribution-grid-snake-dark.svg" alt="contribution snake" width="100%" />
+ 
 <br/><br/>
-
-<i>Informatics student by day, bug hunter and terminal tinkerer by night</i> 💻✨
-
+ 
+<code>this world is open source.</code>
+ 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0D1117&height=90&section=footer" alt="" width="100%" />
+ 
 </div>
-
----
-
-<div align="center">
-
-<h2>🎯 Current Focus</h2>
-
-<pre>
-🎓 Status        Informatics Engineering Student
-💻 Learning      C++
-🔭 Side project  Bug bounty tooling and Neovim setup
-💬 Ask me about  Shell scripting, Neovim, C++ basics
-⚡ Fun fact      still learning, still compiling
-</pre>
-
-</div>
-
----
-
-<div align="center">
-
-<h2>🐍 Contribution Snake</h2>
-
-<img src="https://raw.githubusercontent.com/meow-xth/meow-xth/output/github-contribution-grid-snake-dark.svg" alt="snake" width="100%" />
-
-</div>
-
----
-
-<div align="center">
-
-<h2>📫 Connect With Me</h2>
-
-<a href="https://github.com/meow-xth"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<!-- Tambahkan sendiri kalau mau: LinkedIn, X, Email -->
-
-<br/><br/>
-
-<a href="https://github.com/piyushsuthar/github-readme-quotes"><img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="quote" /></a>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" alt="footer" width="100%" />
-
-<i>this world is open source.</i>
-
-</div>
+ 
