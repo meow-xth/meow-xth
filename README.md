@@ -1,6 +1,6 @@
 <div align="center">
  
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0D1117&height=180&section=header&text=nullvalue.exe&fontSize=52&fontColor=00FF41&animation=fadeIn&fontAlignY=38&desc=still%20learning%20%C2%B7%20still%20compiling&descSize=15&descAlignY=60" alt="nullvalue.exe" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0D1117&height=180&section=header&text=Moch%20Abdie%20Firdaus%20Ridwan&fontSize=38&fontColor=00FF41&animation=fadeIn&fontAlignY=38&desc=still%20learning%20%C2%B7%20still%20compiling&descSize=15&descAlignY=60" alt="Moch Abdie Firdaus Ridwan" width="100%" />
  
 <a href="https://github.com/meow-xth"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1000&color=00FF41&center=true&vCenter=true&width=435&background=0D1117&lines=Informatics+Engineering+Student;C%2B%2B+learner+by+day;Bug+bounty+tinkerer+by+night" alt="typing intro" /></a>
  
@@ -14,7 +14,7 @@
 ### `$ whoami`
  
 ```yaml
-name    : nullvalue.exe
+name    : Moch Abdie Firdaus Ridwan
 role    : Informatics Engineering student
 learning: C++
 building: bug bounty tooling, Neovim setup
